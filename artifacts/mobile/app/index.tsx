@@ -1,6 +1,5 @@
 import React from "react";
 import {
-  Image,
   Platform,
   ScrollView,
   StyleSheet,
@@ -43,15 +42,8 @@ export default function MenuScreen() {
       showsVerticalScrollIndicator={false}
     >
       <View style={styles.headerWrapper}>
-        <View style={styles.headerTextBlock}>
-          <Text style={styles.brandLabel}>Btaste</Text>
-          <Text style={styles.menuTitle}>MENU</Text>
-        </View>
-        <Image
-          source={require("../assets/images/burger_hero.jpg")}
-          style={styles.heroImage}
-          resizeMode="cover"
-        />
+        <Text style={styles.brandLabel}>Btaste</Text>
+        <Text style={styles.menuTitle}>MENU</Text>
       </View>
 
       <View style={styles.decorLine} />
@@ -100,14 +92,7 @@ const styles = StyleSheet.create({
   },
 
   headerWrapper: {
-    flexDirection: "row",
-    alignItems: "center",
-    justifyContent: "space-between",
     marginBottom: 8,
-  },
-  headerTextBlock: {
-    flex: 1,
-    paddingRight: 12,
   },
   brandLabel: {
     fontFamily: "Inter_600SemiBold",
@@ -124,14 +109,6 @@ const styles = StyleSheet.create({
     letterSpacing: 6,
     lineHeight: 56,
   },
-  heroImage: {
-    width: 160,
-    height: 160,
-    borderRadius: 12,
-    borderWidth: 2,
-    borderColor: c.primary,
-  },
-
   decorLine: {
     height: 1,
     backgroundColor: c.primary,
